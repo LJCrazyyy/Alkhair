@@ -1,0 +1,213 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@custom-variant dark (&:is(.dark *));
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 5rem;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+} 
+
+:root {
+  --background: #061636;
+  --foreground: #e6f0ff;
+  --card: #0d2141;
+  --card-foreground: #e6f0ff;
+  --popover: #0f1724;
+  --popover-foreground: #e6f0ff;
+  --primary: #092c77;
+  --primary-foreground: #ffffff;
+  --secondary: #071735;
+  --secondary-foreground: #e6f0ff;
+  --muted: #0f1724;
+  --muted-foreground: #9aaedb;
+  --accent: #122749;
+  --accent-foreground: #e6f0ff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #172034;
+  --input: #0e213f;
+  --ring: #60a5fa;
+  --chart-1: #cfe6ff;
+  --chart-2: #7fb3ff;
+  --chart-3: #4b86ff;
+  --chart-4: #2b6df6;
+  --chart-5: #1e3a8a;
+  --radius: 0.625rem;
+  --sidebar: #071029;
+  --sidebar-foreground: #e6f0ff;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #0b1220;
+  --sidebar-accent-foreground: #e6f0ff;
+  --sidebar-border: #172034;
+  --sidebar-ring: #60a5fa;
+  --hover-green: #16a34a;
+  --hover-green-foreground: #ffffff;
+}
+
+.dark {
+  --background: #071029;
+  --foreground: #e6f7ff;
+  --card: #061022;
+  --card-foreground: #e6f7ff;
+  --popover: #061022;
+  --popover-foreground: #e6f7ff;
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+  --secondary: #0b1220;
+  --secondary-foreground: #e6f7ff;
+  --muted: #0b1220;
+  --muted-foreground: #9bb8e8;
+  --accent: #12314a;
+  --accent-foreground: #e6f7ff;
+  --destructive: #fb7185;
+  --destructive-foreground: #ffffff;
+  --border: #113050;
+  --input: #071029;
+  --ring: #60a5fa;
+  --chart-1: #bfe6ff;
+  --chart-2: #7fb3ff;
+  --chart-3: #5aa0ff;
+  --chart-4: #2b6df6;
+  --chart-5: #164e9c;
+  --sidebar: #031223;
+  --sidebar-foreground: #e6f7ff;
+  --sidebar-primary: #3b82f6;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #071029;
+  --sidebar-accent-foreground: #e6f7ff;
+  --sidebar-border: #0f2031;
+  --sidebar-ring: #60a5fa;
+  --hover-green: #16a34a;
+  --hover-green-foreground: #ffffff;
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-hover-green: var(--hover-green);
+  --color-hover-green-foreground: var(--hover-green-foreground);
+}
+
+@layer base {
+  :root {
+    --background: #0b1220;
+    --foreground: #e6f0ff;
+    --card: #0f1724;
+    --card-foreground: #e6f0ff;
+    --popover: #0f1724;
+    --popover-foreground: #e6f0ff;
+    --primary: #2563eb;
+    --primary-foreground: #ffffff;
+    --secondary: #0b1220;
+    --secondary-foreground: #e6f0ff;
+    --muted: #0f1724;
+    --muted-foreground: #9aaedb;
+    --accent: #1e293b;
+    --accent-foreground: #e6f0ff;
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    --border: #172034;
+    --input: #0f1724;
+    --ring: #60a5fa;
+    --chart-1: #cfe6ff;
+    --chart-2: #7fb3ff;
+    --chart-3: #4b86ff;
+    --chart-4: #2b6df6;
+    --chart-5: #1e3a8a;
+    --radius: 0.625rem;
+    --sidebar-background: #071029;
+    --sidebar-foreground: #e6f0ff;
+    --sidebar-primary: #3b82f6;
+    --sidebar-primary-foreground: #ffffff;
+    --sidebar-accent: #0b1220;
+    --sidebar-accent-foreground: #e6f0ff;
+    --sidebar-border: #172034;
+    --sidebar-ring: #60a5fa;
+    --hover-green: #16a34a;
+    --hover-green-foreground: #ffffff;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /* Button defaults: blue theme, green on hover */
+  button,
+  .button,
+  input[type="button"],
+  input[type="submit"],
+  .btn {
+    background-color: var(--primary);
+    color: var(--primary-foreground);
+    border: 1px solid var(--border);
+  }
+
+  button:hover,
+  .button:hover,
+  input[type="button"]:hover,
+  input[type="submit"]:hover,
+  .btn:hover {
+    background-color: var(--hover-green);
+    color: var(--hover-green-foreground);
+    border-color: color-mix(in srgb, var(--hover-green) 80%, transparent);
+  }
+}
