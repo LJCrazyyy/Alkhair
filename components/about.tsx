@@ -15,11 +15,19 @@ export function About({
 }: AboutProps) {
 
   const items = [
+<<<<<<< HEAD
     { src: mediaSrc, title: "AIRWELL", description: "Sample Airwell Product Shoot." },
     { src: "/Clients/Videos/Camou.mp4", title: "Camou", description: "Product shoot highlights and lighting setups." },
     { src: "/Clients/Videos/Momilo.mp4", title: "Momilo Mio", description: "Behind the scenes footage and team workflow." },
     { src: "/Clients/Videos/Pariscents.mp4", title: "Pariscents", description: "Innovative creative production and storytelling." },
     { src: "/Clients/Videos/Topshion.mp4", title: "Topshion", description: "Comprehensive brand showcase and portfolio." },
+=======
+    { src: mediaSrc, title: "NEWYORK ARMY", description: "NEWYORK ARMY SAMPLE VIDEO." },
+    { src: "/Clients/Videos/CAMOU.mp4", title: "Camou", description: "Product shoot highlights and lighting setups." },
+    { src: "/Clients/Videos/MOMILO.mp4", title: "Momilo Mio", description: "Behind the scenes footage and team workflow." },
+    { src: "/Clients/Videos/PARISCENTS.mp4", title: "Pariscents", description: "Innovative creative production and storytelling." },
+    { src: "/Clients/Videos/TOPSHION.mp4", title: "Topshion", description: "Comprehensive brand showcase and portfolio." },
+>>>>>>> ef907ed (Videos)
   ]
 
   const files = [
